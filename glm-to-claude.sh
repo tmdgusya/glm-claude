@@ -123,7 +123,7 @@ if [ ! -f "$BACKUP_FILE" ] || [ "$BACKUP_CORRUPTED" = true ]; then
         .API_TIMEOUT_MS | select(. == "3000000"),
         .ANTHROPIC_DEFAULT_OPUS_MODEL | select(. == "glm-4.7"),
         .ANTHROPIC_DEFAULT_SONNET_MODEL | select(. == "glm-4.7"),
-        .ANTHROPIC_DEFAULT_HAIKU_MODEL | select(. == "glm-4.5-air")
+        .ANTHROPIC_DEFAULT_HAIKU_MODEL | select(. == "glm-4.7-flash")
     ) else . end' \
         "$SETTINGS_FILE" > "$TMP_FILE"
 

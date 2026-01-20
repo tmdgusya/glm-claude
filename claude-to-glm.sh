@@ -155,7 +155,7 @@ jq --arg api_key "$ZAI_API_KEY" \
    --arg timeout "3000000" \
    --arg opus_model "glm-4.7" \
    --arg sonnet_model "glm-4.7" \
-   --arg haiku_model "glm-4.5-air" \
+   --arg haiku_model "glm-4.7-flashx" \
    '. + {
        "env": ((.env // {}) + {
            "ANTHROPIC_AUTH_TOKEN": $api_key,
@@ -193,7 +193,7 @@ echo -e "   API Endpoint: https://api.z.ai/api/anthropic"
 echo -e "   Model Mapping (via env section):"
 echo -e "     • Claude Opus   → ${BLUE}glm-4.7${NC}"
 echo -e "     • Claude Sonnet → ${BLUE}glm-4.7${NC}"
-echo -e "     • Claude Haiku  → ${BLUE}glm-4.5-air${NC}"
+echo -e "     • Claude Haiku  → ${BLUE}glm-4.7-flash${NC}"
 echo -e "   Settings: $SETTINGS_FILE"
 echo ""
 echo -e "${GREEN}💡 All your plugins and hooks are preserved!${NC}"

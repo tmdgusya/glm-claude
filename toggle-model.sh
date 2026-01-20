@@ -47,7 +47,7 @@ show_status() {
         glm)
             echo -e "${BLUE}✅ Current Mode: Z.ai GLM${NC}"
             echo -e "   ${BLUE}●${NC} Provider: Z.ai"
-            echo -e "   ${BLUE}●${NC} Models: glm-4.7 (Opus/Sonnet), glm-4.5-air (Haiku)"
+            echo -e "   ${BLUE}●${NC} Models: glm-4.7 (Opus/Sonnet), glm-4.7-flashx (Haiku)"
             echo -e "   ${BLUE}●${NC} Endpoint: https://api.z.ai/api/anthropic"
             ;;
         unknown)
